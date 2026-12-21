@@ -1,0 +1,21 @@
+# Allowlist of reviewed public repository files; never stage local study inputs or outputs.
+*
+!/.gitignore
+!/R/
+!/archive/
+!/docs/
+!/figures/
+!/model/
+!/sql/
+!/validation/
+!/R/AMI_NOAF_EJMR_revision_master.R
+!/R/EJMR_verify_local_fast.R
+!/README.md
+!/archive/AMI_NOAF_original_analysis.R
+!/docs/Code_prerequisites.md
+!/figures/cohort_flow_counts.csv
+!/figures/draw_figures.py
+!/model/corrected_model_parameters.csv
+!/model/predict_corrected_model.R
+!/sql/AMI_NOAF_EJMR_revision_master.sql
+!/validation/EJMR_local_verification_summary.csv
