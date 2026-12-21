@@ -1,0 +1,16 @@
+"metric","estimate"
+"mimic_n",738
+"mimic_events",243
+"eicu_n",212
+"eicu_events",39
+"n_checked",950
+"max_abs_prediction_diff",8.91150919724026e-09
+"mean_abs_prediction_diff",1.24955806637523e-09
+"parameters_checked",31
+"max_abs_parameter_diff",4.90899976224313e-09
+"mimic_auc",0.769971318119466
+"mimic_brier",0.179732749492943
+"eicu_auc",0.707721950496517
+"eicu_brier",0.163891465543832
+"max_abs_archived_metric_diff",4.45616823996353e-09
+"verification_pass",1
