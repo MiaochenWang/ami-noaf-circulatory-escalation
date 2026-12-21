@@ -1,0 +1,5 @@
+# Allow only the reviewed research-code directory and repository documentation.
+*
+!/.gitignore
+!/README.md
+!/ami-noaf-circulatory-escalation/
